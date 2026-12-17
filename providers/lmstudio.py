@@ -56,8 +56,13 @@ def chat(
     message = choice.get("message") or {}
     usage = data.get("usage") or {}
     completion_tokens = usage.get("completion_tokens", 0) or 0
+    content = message.get("content") or ""
+    if not content:
+        # Modelos com reasoning (ex.: qwen-3.8-27b-uncensored-mlx-mixed_3_6)
+        # esgotam o max_tokens no reasoning_content e retornam content vazio.
+        content = message.get("reasoning_content") or ""
     return {
-        "content": message.get("content") or "",
+        "content": content,
         "usage": usage,
         "elapsed": round(elapsed, 4),
         "tokens_per_second": round(completion_tokens / elapsed, 3) if elapsed else 0,

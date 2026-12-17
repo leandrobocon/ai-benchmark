@@ -23,7 +23,6 @@ PRIORITY_MODELS = [
     "qwen/qwen2.5-coder-14b",          # O melhor para código
     "google/gemma-4-12b",               # Generalista rápido
     "qwen/qwen3.5-9b",                 # Qwen geral
-    "qwen/qwen3.6-27b",                # Qwen grande
     "openai/gpt-oss-20b",               # GPT open source
     "google/gemma-4-26b-a4b",           # Gemma MoE
     "prism-ml/bonsai-27b",              # Bonsai (alternative)

@@ -14,7 +14,6 @@ RESULTS = ROOT / "resultados"
 BATCHES = [
     ["google/gemma-4-26b-a4b-qat", "qwen/qwen3.5-9b"],
     ["openai/gpt-oss-20b", "qwen/qwen2.5-coder-14b"],
-    ["qwen3.8-27b-uncensored-mlx", "qwen3.8-27b-mlx"],
 ]
 
 
